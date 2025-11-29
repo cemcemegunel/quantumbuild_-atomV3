@@ -1,0 +1,5 @@
+{
+  "name": "QuantumBuild: Atom Sim",
+  "description": "Interactive 3D Atom Building Simulation enforcing Aufbau, Pauli, and Hund's rules for elements He-Ca.",
+  "requestFramePermissions": []
+}
